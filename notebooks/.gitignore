@@ -1,0 +1,24 @@
+# Entornos virtuales
+.venv/
+env/
+venv/
+
+# Archivos de entorno
+.env
+
+# Datos locales o sensibles
+data/
+*.csv
+*.parquet
+
+# Archivos temporales de Jupyter
+.ipynb_checkpoints/
+
+# Cache / compilación
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuración de VS Code
+.vscode/
